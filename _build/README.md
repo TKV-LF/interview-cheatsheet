@@ -54,3 +54,6 @@ Check `cv/CV_JS.tex`, `cv/CV_PHP.tex`, `cv/CV_DEVOPS.tex`. These were also confi
 - Coaching ("Lead with…", "Same story as Q4", "Rescue lines are on…") goes in `notes`, never in the answer.
 - Honest about gaps: say what you have shipped, what you have only studied, and how you would ramp.
 - No company names from old interviews (Globant, Go1, Kaopiz, QNAP, INTOWELL) on the subject pages.
+
+`system-design-300.html` and `assets/sd300/` are a static copy of Nguyễn Hùng Việt's
+285 system design questions (images). The build does not touch them.

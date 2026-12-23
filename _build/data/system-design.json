@@ -2,7 +2,7 @@
  "page": "system",
  "href": "system-design.html",
  "title": "System design",
- "intro": "A simple path first. Scale only the part that breaks.",
+ "intro": "A simple path first. Scale only the part that breaks. Also: <a href=\"system-design-300.html\">285 câu hỏi System Design (Nguyễn Hùng Việt)</a>, in pictures, searchable by question.",
  "sections": [
   {
    "id": "sec-how-you-approach-it",
